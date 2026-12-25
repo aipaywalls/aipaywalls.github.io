@@ -1,0 +1,39 @@
+# AIPaywalls UX & Vibe-Coding Playbook (GitHub Pages Hub)
+
+> Open-source developer and designer index for AIPaywalls by BillDog: 12 mobile & web paywall conversion patterns, 16 AI coding & vibe-builder prompt guides, and 25 app verticals pointing to 427 live interactive native templates on https://aipaywalls.com.
+
+Canonical template directory & free App-Store-URL AI Paywall Generator: https://aipaywalls.com
+Full template Markdown index: https://aipaywalls.com/llms.txt
+Unified SDK & 65-tool OAuth 2.1 MCP server playbooks: https://billdog.io/ai
+
+## Conversion UX Patterns
+- [Benefit Stack & Feature Checklist Paywalls (239 templates)](https://aipaywalls.com/patterns/feature-checklist.md)
+- [Multi-Tier & Plan Comparison Paywalls (176 templates)](https://aipaywalls.com/patterns/plan-comparison.md)
+- [Annual Plan & Savings Anchor Paywalls (149 templates)](https://aipaywalls.com/patterns/annual-savings.md)
+- [Free Trial Paywalls (140 templates)](https://aipaywalls.com/patterns/free-trial.md)
+- [Social Proof, Ratings & Review Paywalls (92 templates)](https://aipaywalls.com/patterns/social-proof.md)
+- [Weekly & Short-Cycle Paywalls (70 templates)](https://aipaywalls.com/patterns/weekly-subscription.md)
+- [Annual Switch, Add-On & Win-Back Offers (17 templates)](https://aipaywalls.com/patterns/upsell-winback.md)
+- [Onboarding, Surveys & Announcement Walls (16 templates)](https://aipaywalls.com/patterns/onboarding-primer.md)
+- [Multi-Screen Onboarding & Save Funnels (15 templates)](https://aipaywalls.com/patterns/multi-screen-funnel.md)
+- [Trial Timeline & Reminder-Toggle Paywalls (10 templates)](https://aipaywalls.com/patterns/trial-reminder.md)
+- [Sign-In & Account Creation Walls (10 templates)](https://aipaywalls.com/patterns/sign-in-auth.md)
+- [Hard Paywalls, Quota Limits & Feature Gates (7 templates)](https://aipaywalls.com/patterns/hard-gate.md)
+
+## AI & Vibe-Coding Paywall Playbooks
+- [Lovable Paywall UI Guide](https://aipaywalls.com/tools/lovable.md) · [Full-Stack SDK/MCP Guide](https://billdog.io/ai/lovable.md)
+- [Replit Paywall UI Guide](https://aipaywalls.com/tools/replit.md) · [Full-Stack SDK/MCP Guide](https://billdog.io/ai/replit.md)
+- [Emergent Paywall UI Guide](https://aipaywalls.com/tools/emergent.md) · [Full-Stack SDK/MCP Guide](https://billdog.io/ai/emergent.md)
+- [Bolt.new Paywall UI Guide](https://aipaywalls.com/tools/bolt.md) · [Full-Stack SDK/MCP Guide](https://billdog.io/ai/bolt.md)
+- [v0 by Vercel Paywall UI Guide](https://aipaywalls.com/tools/v0.md) · [Full-Stack SDK/MCP Guide](https://billdog.io/ai/v0.md)
+- [Rork Paywall UI Guide](https://aipaywalls.com/tools/rork.md) · [Full-Stack SDK/MCP Guide](https://billdog.io/ai/rork.md)
+- [Google Antigravity Paywall UI Guide](https://aipaywalls.com/tools/antigravity.md) · [Full-Stack SDK/MCP Guide](https://billdog.io/ai/antigravity.md)
+- [Claude Code Paywall UI Guide](https://aipaywalls.com/tools/claude-code.md) · [Full-Stack SDK/MCP Guide](https://billdog.io/ai/claude-code.md)
+- [Cursor Paywall UI Guide](https://aipaywalls.com/tools/cursor.md) · [Full-Stack SDK/MCP Guide](https://billdog.io/ai/cursor.md)
+- [Windsurf Paywall UI Guide](https://aipaywalls.com/tools/windsurf.md) · [Full-Stack SDK/MCP Guide](https://billdog.io/ai/windsurf.md)
+- [VS Code & GitHub Copilot Paywall UI Guide](https://aipaywalls.com/tools/copilot.md) · [Full-Stack SDK/MCP Guide](https://billdog.io/ai/copilot.md)
+- [OpenAI Codex Paywall UI Guide](https://aipaywalls.com/tools/codex.md) · [Full-Stack SDK/MCP Guide](https://billdog.io/ai/codex.md)
+- [ChatGPT Paywall UI Guide](https://aipaywalls.com/tools/chatgpt.md) · [Full-Stack SDK/MCP Guide](https://billdog.io/ai/chatgpt.md)
+- [Claude Paywall UI Guide](https://aipaywalls.com/tools/claude.md) · [Full-Stack SDK/MCP Guide](https://billdog.io/ai/claude.md)
+- [Perplexity Paywall UI Guide](https://aipaywalls.com/tools/perplexity.md) · [Full-Stack SDK/MCP Guide](https://billdog.io/ai/perplexity.md)
+- [Google Gemini Paywall UI Guide](https://aipaywalls.com/tools/gemini.md) · [Full-Stack SDK/MCP Guide](https://billdog.io/ai/gemini.md)

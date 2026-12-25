@@ -1,0 +1,485 @@
+{
+  "generatedAt": "2026-12-25",
+  "stats": {
+    "totalTemplates": 427,
+    "wallAndFunnelCount": 350,
+    "componentBlockCount": 77,
+    "categoryCount": 25,
+    "patternCount": 12,
+    "flowCount": 8
+  },
+  "categories": [
+    {
+      "slug": "ai-apps",
+      "url": "https://aipaywalls.com/categories/ai-apps",
+      "markdownUrl": "https://aipaywalls.com/categories/ai-apps.md",
+      "name": "AI & Assistant Apps",
+      "count": 44,
+      "summary": "Subscription paywalls, weekly Pro tiers, usage-credit gates, and free-trial flows modeled on top AI assistant, AI photo/video, and smart productivity apps."
+    },
+    {
+      "slug": "productivity",
+      "url": "https://aipaywalls.com/categories/productivity",
+      "markdownUrl": "https://aipaywalls.com/categories/productivity.md",
+      "name": "Productivity",
+      "count": 37,
+      "summary": "Curated collection of 37 editable Productivity subscription paywalls, feature gates, and onboarding flows modeled on real-world mobile monetization patterns."
+    },
+    {
+      "slug": "health-and-fitness",
+      "url": "https://aipaywalls.com/categories/health-and-fitness",
+      "markdownUrl": "https://aipaywalls.com/categories/health-and-fitness.md",
+      "name": "Health & Fitness",
+      "count": 33,
+      "summary": "Curated collection of 33 editable Health & Fitness subscription paywalls, feature gates, and onboarding flows modeled on real-world mobile monetization patterns."
+    },
+    {
+      "slug": "business",
+      "url": "https://aipaywalls.com/categories/business",
+      "markdownUrl": "https://aipaywalls.com/categories/business.md",
+      "name": "Business",
+      "count": 24,
+      "summary": "Curated collection of 24 editable Business subscription paywalls, feature gates, and onboarding flows modeled on real-world mobile monetization patterns."
+    },
+    {
+      "slug": "graphics-and-design",
+      "url": "https://aipaywalls.com/categories/graphics-and-design",
+      "markdownUrl": "https://aipaywalls.com/categories/graphics-and-design.md",
+      "name": "Graphics & Design",
+      "count": 24,
+      "summary": "Curated collection of 24 editable Graphics & Design subscription paywalls, feature gates, and onboarding flows modeled on real-world mobile monetization patterns."
+    },
+    {
+      "slug": "developer-tools",
+      "url": "https://aipaywalls.com/categories/developer-tools",
+      "markdownUrl": "https://aipaywalls.com/categories/developer-tools.md",
+      "name": "Developer Tools",
+      "count": 22,
+      "summary": "Curated collection of 22 editable Developer Tools subscription paywalls, feature gates, and onboarding flows modeled on real-world mobile monetization patterns."
+    },
+    {
+      "slug": "lifestyle",
+      "url": "https://aipaywalls.com/categories/lifestyle",
+      "markdownUrl": "https://aipaywalls.com/categories/lifestyle.md",
+      "name": "Lifestyle",
+      "count": 21,
+      "summary": "Curated collection of 21 editable Lifestyle subscription paywalls, feature gates, and onboarding flows modeled on real-world mobile monetization patterns."
+    },
+    {
+      "slug": "utilities",
+      "url": "https://aipaywalls.com/categories/utilities",
+      "markdownUrl": "https://aipaywalls.com/categories/utilities.md",
+      "name": "Utilities",
+      "count": 21,
+      "summary": "Curated collection of 21 editable Utilities subscription paywalls, feature gates, and onboarding flows modeled on real-world mobile monetization patterns."
+    },
+    {
+      "slug": "photo-and-video",
+      "url": "https://aipaywalls.com/categories/photo-and-video",
+      "markdownUrl": "https://aipaywalls.com/categories/photo-and-video.md",
+      "name": "Photo & Video",
+      "count": 17,
+      "summary": "Curated collection of 17 editable Photo & Video subscription paywalls, feature gates, and onboarding flows modeled on real-world mobile monetization patterns."
+    },
+    {
+      "slug": "reference",
+      "url": "https://aipaywalls.com/categories/reference",
+      "markdownUrl": "https://aipaywalls.com/categories/reference.md",
+      "name": "Reference",
+      "count": 16,
+      "summary": "Curated collection of 16 editable Reference subscription paywalls, feature gates, and onboarding flows modeled on real-world mobile monetization patterns."
+    },
+    {
+      "slug": "education",
+      "url": "https://aipaywalls.com/categories/education",
+      "markdownUrl": "https://aipaywalls.com/categories/education.md",
+      "name": "Education",
+      "count": 15,
+      "summary": "Curated collection of 15 editable Education subscription paywalls, feature gates, and onboarding flows modeled on real-world mobile monetization patterns."
+    },
+    {
+      "slug": "medical",
+      "url": "https://aipaywalls.com/categories/medical",
+      "markdownUrl": "https://aipaywalls.com/categories/medical.md",
+      "name": "Medical",
+      "count": 15,
+      "summary": "Curated collection of 15 editable Medical subscription paywalls, feature gates, and onboarding flows modeled on real-world mobile monetization patterns."
+    },
+    {
+      "slug": "entertainment",
+      "url": "https://aipaywalls.com/categories/entertainment",
+      "markdownUrl": "https://aipaywalls.com/categories/entertainment.md",
+      "name": "Entertainment",
+      "count": 13,
+      "summary": "Curated collection of 13 editable Entertainment subscription paywalls, feature gates, and onboarding flows modeled on real-world mobile monetization patterns."
+    },
+    {
+      "slug": "food-and-drink",
+      "url": "https://aipaywalls.com/categories/food-and-drink",
+      "markdownUrl": "https://aipaywalls.com/categories/food-and-drink.md",
+      "name": "Food & Drink",
+      "count": 13,
+      "summary": "Curated collection of 13 editable Food & Drink subscription paywalls, feature gates, and onboarding flows modeled on real-world mobile monetization patterns."
+    },
+    {
+      "slug": "navigation",
+      "url": "https://aipaywalls.com/categories/navigation",
+      "markdownUrl": "https://aipaywalls.com/categories/navigation.md",
+      "name": "Navigation",
+      "count": 12,
+      "summary": "Curated collection of 12 editable Navigation subscription paywalls, feature gates, and onboarding flows modeled on real-world mobile monetization patterns."
+    },
+    {
+      "slug": "shopping",
+      "url": "https://aipaywalls.com/categories/shopping",
+      "markdownUrl": "https://aipaywalls.com/categories/shopping.md",
+      "name": "Shopping",
+      "count": 10,
+      "summary": "Curated collection of 10 editable Shopping subscription paywalls, feature gates, and onboarding flows modeled on real-world mobile monetization patterns."
+    },
+    {
+      "slug": "social-networking",
+      "url": "https://aipaywalls.com/categories/social-networking",
+      "markdownUrl": "https://aipaywalls.com/categories/social-networking.md",
+      "name": "Social Networking",
+      "count": 10,
+      "summary": "Curated collection of 10 editable Social Networking subscription paywalls, feature gates, and onboarding flows modeled on real-world mobile monetization patterns."
+    },
+    {
+      "slug": "weather",
+      "url": "https://aipaywalls.com/categories/weather",
+      "markdownUrl": "https://aipaywalls.com/categories/weather.md",
+      "name": "Weather",
+      "count": 8,
+      "summary": "Curated collection of 8 editable Weather subscription paywalls, feature gates, and onboarding flows modeled on real-world mobile monetization patterns."
+    },
+    {
+      "slug": "finance",
+      "url": "https://aipaywalls.com/categories/finance",
+      "markdownUrl": "https://aipaywalls.com/categories/finance.md",
+      "name": "Finance",
+      "count": 7,
+      "summary": "Curated collection of 7 editable Finance subscription paywalls, feature gates, and onboarding flows modeled on real-world mobile monetization patterns."
+    },
+    {
+      "slug": "sports",
+      "url": "https://aipaywalls.com/categories/sports",
+      "markdownUrl": "https://aipaywalls.com/categories/sports.md",
+      "name": "Sports",
+      "count": 7,
+      "summary": "Curated collection of 7 editable Sports subscription paywalls, feature gates, and onboarding flows modeled on real-world mobile monetization patterns."
+    },
+    {
+      "slug": "games",
+      "url": "https://aipaywalls.com/categories/games",
+      "markdownUrl": "https://aipaywalls.com/categories/games.md",
+      "name": "Games",
+      "count": 6,
+      "summary": "Curated collection of 6 editable Games subscription paywalls, feature gates, and onboarding flows modeled on real-world mobile monetization patterns."
+    },
+    {
+      "slug": "music",
+      "url": "https://aipaywalls.com/categories/music",
+      "markdownUrl": "https://aipaywalls.com/categories/music.md",
+      "name": "Music",
+      "count": 6,
+      "summary": "Curated collection of 6 editable Music subscription paywalls, feature gates, and onboarding flows modeled on real-world mobile monetization patterns."
+    },
+    {
+      "slug": "travel",
+      "url": "https://aipaywalls.com/categories/travel",
+      "markdownUrl": "https://aipaywalls.com/categories/travel.md",
+      "name": "Travel",
+      "count": 5,
+      "summary": "Curated collection of 5 editable Travel subscription paywalls, feature gates, and onboarding flows modeled on real-world mobile monetization patterns."
+    },
+    {
+      "slug": "books",
+      "url": "https://aipaywalls.com/categories/books",
+      "markdownUrl": "https://aipaywalls.com/categories/books.md",
+      "name": "Books",
+      "count": 4,
+      "summary": "Curated collection of 4 editable Books subscription paywalls, feature gates, and onboarding flows modeled on real-world mobile monetization patterns."
+    },
+    {
+      "slug": "news",
+      "url": "https://aipaywalls.com/categories/news",
+      "markdownUrl": "https://aipaywalls.com/categories/news.md",
+      "name": "News",
+      "count": 4,
+      "summary": "Curated collection of 4 editable News subscription paywalls, feature gates, and onboarding flows modeled on real-world mobile monetization patterns."
+    }
+  ],
+  "patterns": [
+    {
+      "slug": "free-trial",
+      "url": "https://aipaywalls.com/patterns/free-trial",
+      "markdownUrl": "https://aipaywalls.com/patterns/free-trial.md",
+      "name": "Free Trial Paywalls",
+      "count": 140,
+      "summary": "Paywall layouts leading with a $0 introductory trial (3-day, 7-day, or 14-day) to lower initial commitment friction while pre-selecting a recurring subscription plan.",
+      "uxTip": "State the trial duration, exact post-trial billing amount, and 'Cancel anytime' assurance directly adjacent to the primary OS purchase CTA."
+    },
+    {
+      "slug": "annual-savings",
+      "url": "https://aipaywalls.com/patterns/annual-savings",
+      "markdownUrl": "https://aipaywalls.com/patterns/annual-savings.md",
+      "name": "Annual Plan & Savings Anchor Paywalls",
+      "count": 149,
+      "summary": "Subscription screens anchoring user choice around a discounted yearly tier using per-month or per-week price framing and 'Best Value' or '% Save' badges.",
+      "uxTip": "Show the effective monthly equivalent alongside the full annual charge required by App Store Guideline 3.1.2 and Google Play Billing policy."
+    },
+    {
+      "slug": "weekly-subscription",
+      "url": "https://aipaywalls.com/patterns/weekly-subscription",
+      "markdownUrl": "https://aipaywalls.com/patterns/weekly-subscription.md",
+      "name": "Weekly & Short-Cycle Paywalls",
+      "count": 70,
+      "summary": "High-velocity weekly subscription and Pro/Lite short-cycle pricing patterns common in AI utilities, photo/video editors, and consumer tool apps.",
+      "uxTip": "Pair a weekly low-barrier option with an annual savings tier so high-intent users self-select higher LTV retention."
+    },
+    {
+      "slug": "plan-comparison",
+      "url": "https://aipaywalls.com/patterns/plan-comparison",
+      "markdownUrl": "https://aipaywalls.com/patterns/plan-comparison.md",
+      "name": "Multi-Tier & Plan Comparison Paywalls",
+      "count": 176,
+      "summary": "Side-by-side or stacked multi-plan selectors (Weekly vs. Monthly vs. Annual, or Lite vs. Pro) that use decoy pricing and visual highlight borders to guide tier selection.",
+      "uxTip": "Cap visible choices at 2–3 plans on mobile screens and pre-select the highest-LTV recommended tier with clear contrast."
+    },
+    {
+      "slug": "trial-reminder",
+      "url": "https://aipaywalls.com/patterns/trial-reminder",
+      "markdownUrl": "https://aipaywalls.com/patterns/trial-reminder.md",
+      "name": "Trial Timeline & Reminder-Toggle Paywalls",
+      "count": 10,
+      "summary": "Transparency-led trial screens visualizing Day 1 (Instant Access), Day 5 (Reminder Notification), and Day 7 (First Charge) or offering an interactive reminder switch.",
+      "uxTip": "Explicit trial reminder timelines consistently lift trial-start conversion while reducing Day-7 involuntary refund requests."
+    },
+    {
+      "slug": "feature-checklist",
+      "url": "https://aipaywalls.com/patterns/feature-checklist",
+      "markdownUrl": "https://aipaywalls.com/patterns/feature-checklist.md",
+      "name": "Benefit Stack & Feature Checklist Paywalls",
+      "count": 239,
+      "summary": "Outcome-driven paywalls pairing a focused hero visual with 3–5 scannable benefit checkmarks that translate Pro capabilities into immediate user outcomes.",
+      "uxTip": "Order checklist items by the #1 job-to-be-done that brought the user to the gate, keeping each line under 45 characters for 375px viewports."
+    },
+    {
+      "slug": "social-proof",
+      "url": "https://aipaywalls.com/patterns/social-proof",
+      "markdownUrl": "https://aipaywalls.com/patterns/social-proof.md",
+      "name": "Social Proof, Ratings & Review Paywalls",
+      "count": 92,
+      "summary": "Trust-anchored subscription walls integrating App Store star badges, review quotes, laurel awards, or active community milestones above the plan picker.",
+      "uxTip": "Place one specific, outcome-focused customer quote or verified rating badge near the decision zone rather than stacking long review carousels."
+    },
+    {
+      "slug": "hard-gate",
+      "url": "https://aipaywalls.com/patterns/hard-gate",
+      "markdownUrl": "https://aipaywalls.com/patterns/hard-gate.md",
+      "name": "Hard Paywalls, Quota Limits & Feature Gates",
+      "count": 7,
+      "summary": "Contextual paywalls triggered when a free usage quota runs out, a trial expires, or a user taps a locked Pro capability (including Watch-Ad-or-Upgrade hybrid gates).",
+      "uxTip": "Always surface a visible 'Restore Purchases' action on non-dismissible gates so returning subscribers on new devices are never stranded."
+    },
+    {
+      "slug": "upsell-winback",
+      "url": "https://aipaywalls.com/patterns/upsell-winback",
+      "markdownUrl": "https://aipaywalls.com/patterns/upsell-winback.md",
+      "name": "Annual Switch, Add-On & Win-Back Offers",
+      "count": 17,
+      "summary": "Lifecycle monetization screens designed for existing or lapsed subscribers: monthly-to-annual upgrade prompts, consumable credit add-ons, and discounted win-back walls.",
+      "uxTip": "Lead with what changed since the subscriber churned or the exact dollar savings of switching from monthly to annual billing."
+    },
+    {
+      "slug": "multi-screen-funnel",
+      "url": "https://aipaywalls.com/patterns/multi-screen-funnel",
+      "markdownUrl": "https://aipaywalls.com/patterns/multi-screen-funnel.md",
+      "name": "Multi-Screen Onboarding & Save Funnels",
+      "count": 15,
+      "summary": "Routed multi-step flows (Goal Picker → Tailored Plan → Paywall, Survey → Custom Offer, and 3-step Cancellation Save Flows) compiled as a single native wall.",
+      "uxTip": "Keep pre-paywall personalization steps to 2–3 taps and reflect the user's selected goal in the final offer headline."
+    },
+    {
+      "slug": "onboarding-primer",
+      "url": "https://aipaywalls.com/patterns/onboarding-primer",
+      "markdownUrl": "https://aipaywalls.com/patterns/onboarding-primer.md",
+      "name": "Onboarding, Surveys & Announcement Walls",
+      "count": 16,
+      "summary": "First-run value propositions, notification permission primers, 1-tap NPS/exit surveys, and release-note spotlights built with the same remote wall engine.",
+      "uxTip": "Use an in-app permission primer before invoking the OS push dialog so you preserve the single native prompt until the user opts in."
+    },
+    {
+      "slug": "sign-in-auth",
+      "url": "https://aipaywalls.com/patterns/sign-in-auth",
+      "markdownUrl": "https://aipaywalls.com/patterns/sign-in-auth.md",
+      "name": "Sign-In & Account Creation Walls",
+      "count": 10,
+      "summary": "Native authentication gates combining Apple/Google social sign-in with email/password entry at the exact moment cross-device sync or entitlement backup is needed.",
+      "uxTip": "Place 1-tap social auth above email fields and allow guest dismissal whenever account creation is optional."
+    }
+  ],
+  "tools": [
+    {
+      "slug": "lovable",
+      "name": "Lovable",
+      "cluster": "vibe-builders",
+      "badge": "React · Vite · Capacitor",
+      "vanity": "/lovable",
+      "seoDescription": "Add remote paywalls, free trials, and subscriptions to a Lovable app using @billdog.io/web for Stripe or @billdog.io/capacitor for iOS & Android.",
+      "aipaywallsUrl": "https://aipaywalls.com/tools/lovable",
+      "billdogUrl": "https://billdog.io/ai/lovable"
+    },
+    {
+      "slug": "replit",
+      "name": "Replit",
+      "cluster": "vibe-builders",
+      "badge": "Full-Stack Web & Expo Mobile",
+      "vanity": "/replit",
+      "seoDescription": "Build remote mobile and web subscription paywalls in Replit Agent using @billdog.io/web for React apps or @billdog.io/expo for Expo iOS & Android builds.",
+      "aipaywallsUrl": "https://aipaywalls.com/tools/replit",
+      "billdogUrl": "https://billdog.io/ai/replit"
+    },
+    {
+      "slug": "emergent",
+      "name": "Emergent",
+      "cluster": "vibe-builders",
+      "badge": "Autonomous Full-Stack & Mobile Agent",
+      "vanity": "/emergent",
+      "seoDescription": "Monetize full-stack web and Expo mobile apps built in Emergent with remote BillDog paywalls, free trials, Stripe web billing, and native mobile IAP.",
+      "aipaywallsUrl": "https://aipaywalls.com/tools/emergent",
+      "billdogUrl": "https://billdog.io/ai/emergent"
+    },
+    {
+      "slug": "bolt",
+      "name": "Bolt.new",
+      "cluster": "vibe-builders",
+      "badge": "WebContainers · React & Expo",
+      "vanity": "/bolt",
+      "seoDescription": "Wire subscription paywalls into Bolt.new React web apps and Bolt Expo mobile projects with @billdog.io/web, @billdog.io/expo, and editable templates.",
+      "aipaywallsUrl": "https://aipaywalls.com/tools/bolt",
+      "billdogUrl": "https://billdog.io/ai/bolt"
+    },
+    {
+      "slug": "v0",
+      "name": "v0 by Vercel",
+      "cluster": "vibe-builders",
+      "badge": "Next.js App Router · BYO-UI",
+      "vanity": "/v0",
+      "seoDescription": "Turn v0 by Vercel Next.js pricing screens into working subscription paywalls using @billdog.io/web, remote offerings, and live entitlement checks.",
+      "aipaywallsUrl": "https://aipaywalls.com/tools/v0",
+      "billdogUrl": "https://billdog.io/ai/v0"
+    },
+    {
+      "slug": "rork",
+      "name": "Rork",
+      "cluster": "vibe-builders",
+      "badge": "AI Mobile App Builder · Expo / RN",
+      "vanity": "/rork",
+      "seoDescription": "Ship App Store and Google Play subscription paywalls in Rork and Expo mobile vibe-coding builders using @billdog.io/expo and 427+ native templates.",
+      "aipaywallsUrl": "https://aipaywalls.com/tools/rork",
+      "billdogUrl": "https://billdog.io/ai/rork"
+    },
+    {
+      "slug": "antigravity",
+      "name": "Google Antigravity",
+      "cluster": "coding-agents",
+      "badge": "Official Plugin · 64 MCP Tools",
+      "vanity": "/antigravity",
+      "seoDescription": "Install the official BillDog plugin in Google Antigravity (agy) to design native paywalls, wire StoreKit/Play/Web SDKs, and run A/B tests via MCP.",
+      "aipaywallsUrl": "https://aipaywalls.com/tools/antigravity",
+      "billdogUrl": "https://billdog.io/ai/antigravity"
+    },
+    {
+      "slug": "claude-code",
+      "name": "Claude Code",
+      "cluster": "coding-agents",
+      "badge": "CLI Plugin · 64 MCP Tools",
+      "vanity": "/claude-code",
+      "seoDescription": "Install the BillDog plugin in Anthropic Claude Code to create mobile & web paywalls from 427+ templates, wire StoreKit/Play SDKs, and run A/B tests.",
+      "aipaywallsUrl": "https://aipaywalls.com/tools/claude-code",
+      "billdogUrl": "https://billdog.io/ai/claude-code"
+    },
+    {
+      "slug": "cursor",
+      "name": "Cursor",
+      "cluster": "coding-agents",
+      "badge": "One-Click MCP Deeplink",
+      "vanity": "/cursor",
+      "seoDescription": "Connect Cursor to BillDog's one-click MCP server to generate native mobile & web paywalls, wire StoreKit 2 / Play Billing / Stripe, and run A/B tests.",
+      "aipaywallsUrl": "https://aipaywalls.com/tools/cursor",
+      "billdogUrl": "https://billdog.io/ai/cursor"
+    },
+    {
+      "slug": "windsurf",
+      "name": "Windsurf",
+      "cluster": "coding-agents",
+      "badge": "Cascade MCP · Native & Web",
+      "vanity": "/windsurf",
+      "seoDescription": "Configure BillDog MCP in Windsurf Cascade (serverUrl) to design mobile & web paywalls, wire StoreKit/Play/Web SDKs, and manage subscription offerings.",
+      "aipaywallsUrl": "https://aipaywalls.com/tools/windsurf",
+      "billdogUrl": "https://billdog.io/ai/windsurf"
+    },
+    {
+      "slug": "copilot",
+      "name": "VS Code & GitHub Copilot",
+      "cluster": "coding-agents",
+      "badge": "VS Code Agent Mode · HTTP MCP",
+      "vanity": "/copilot",
+      "seoDescription": "Install BillDog MCP in VS Code & GitHub Copilot Agent Mode to scaffold mobile and web paywalls, wire native SDKs, and test subscription placements.",
+      "aipaywallsUrl": "https://aipaywalls.com/tools/copilot",
+      "billdogUrl": "https://billdog.io/ai/copilot"
+    },
+    {
+      "slug": "codex",
+      "name": "OpenAI Codex",
+      "cluster": "coding-agents",
+      "badge": "Codex CLI & Cloud · AGENTS.md",
+      "vanity": "/codex",
+      "seoDescription": "Configure OpenAI Codex CLI and Codex Cloud agents with BillDog MCP and AGENTS.md rules to wire native mobile & web paywalls and verify billing flows.",
+      "aipaywallsUrl": "https://aipaywalls.com/tools/codex",
+      "billdogUrl": "https://billdog.io/ai/codex"
+    },
+    {
+      "slug": "chatgpt",
+      "name": "ChatGPT",
+      "cluster": "chat-assistants",
+      "badge": "BillDog Plugin · Copy & Teardowns",
+      "vanity": "/chatgpt",
+      "seoDescription": "Use ChatGPT with the BillDog plugin and AIPaywalls.com Markdown teardowns to write high-converting mobile paywall copy, pricing tiers, and A/B tests.",
+      "aipaywallsUrl": "https://aipaywalls.com/tools/chatgpt",
+      "billdogUrl": "https://billdog.io/ai/chatgpt"
+    },
+    {
+      "slug": "claude",
+      "name": "Claude",
+      "cluster": "chat-assistants",
+      "badge": "Custom Connector · OAuth 2.1 MCP",
+      "vanity": "/claude",
+      "seoDescription": "Connect Claude.ai & Claude Desktop directly to BillDog MCP (https://api.billdog.io/mcp) to design native mobile paywalls, audit copy, and run A/B tests.",
+      "aipaywallsUrl": "https://aipaywalls.com/tools/claude",
+      "billdogUrl": "https://billdog.io/ai/claude"
+    },
+    {
+      "slug": "perplexity",
+      "name": "Perplexity",
+      "cluster": "chat-assistants",
+      "badge": "Remote OAuth Connector · Research",
+      "vanity": "/perplexity",
+      "seoDescription": "Connect Perplexity Pro/Max to BillDog's Remote OAuth MCP server and benchmark competitor app pricing, trial patterns, and paywalls on AIPaywalls.com.",
+      "aipaywallsUrl": "https://aipaywalls.com/tools/perplexity",
+      "billdogUrl": "https://billdog.io/ai/perplexity"
+    },
+    {
+      "slug": "gemini",
+      "name": "Google Gemini",
+      "cluster": "chat-assistants",
+      "badge": "Gemini CLI MCP · 1M Context Corpus",
+      "vanity": "/gemini",
+      "seoDescription": "Connect Gemini CLI to BillDog MCP and feed AIPaywalls.com's full Markdown corpus into Google Gemini to design Android, iOS, Flutter, and Web paywalls.",
+      "aipaywallsUrl": "https://aipaywalls.com/tools/gemini",
+      "billdogUrl": "https://billdog.io/ai/gemini"
+    }
+  ]
+}

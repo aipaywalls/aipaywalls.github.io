@@ -1,0 +1,579 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AIPaywalls UX Playbook — 12 Paywall Patterns, 16 AI Prompts &amp; 427 Templates</title>
+<meta name="description" content="Open-source paywall UX cheat-sheet by BillDog: 12 mobile &amp; web conversion patterns, 16 AI &amp; vibe-coding prompt playbooks, JSON/llms.txt feeds, and 427 live native templates.">
+<link rel="canonical" href="https://aipaywalls.github.io/">
+<link rel="alternate" type="text/markdown" href="https://aipaywalls.github.io/llms.txt">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AIPaywalls by BillDog">
+<meta property="og:title" content="AIPaywalls UX Playbook — Conversion Patterns &amp; AI Coding Prompts">
+<meta property="og:description" content="12 mobile &amp; web subscription paywall UX patterns, 16 vibe-coding &amp; MCP prompt recipes, and 427 live editable native templates.">
+<meta property="og:url" content="https://aipaywalls.github.io/">
+<meta property="og:image" content="https://aipaywalls.com/og/home.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AIPaywalls UX Playbook — Conversion Patterns &amp; AI Coding Prompts">
+<meta name="twitter:description" content="12 subscription paywall UX patterns, 16 vibe-coding &amp; MCP prompt recipes, and 427 live native templates.">
+<meta name="twitter:image" content="https://aipaywalls.com/og/home.png">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<meta name="color-scheme" content="light dark">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://aipaywalls.com/#organization","name":"AIPaywalls by BillDog","url":"https://aipaywalls.com","logo":"https://aipaywalls.github.io/logo.svg","sameAs":["https://aipaywalls.com","https://github.com/aipaywalls","https://aipaywalls.github.io","https://github.com/billdogai"],"parentOrganization":{"@type":"Organization","name":"BillDog","url":"https://billdog.io"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","@id":"https://aipaywalls.github.io/#website","name":"AIPaywalls UX & Vibe-Coding Playbook","url":"https://aipaywalls.github.io/","publisher":{"@id":"https://aipaywalls.com/#organization"},"inLanguage":"en"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Mobile & AI App Paywall UX Patterns and Vibe-Coding Guides","numberOfItems":28,"itemListElement":[{"@type":"ListItem","position":1,"name":"Free Trial Paywalls Paywall Pattern (140 templates)","url":"https://aipaywalls.com/patterns/free-trial"},{"@type":"ListItem","position":2,"name":"Annual Plan & Savings Anchor Paywalls Paywall Pattern (149 templates)","url":"https://aipaywalls.com/patterns/annual-savings"},{"@type":"ListItem","position":3,"name":"Weekly & Short-Cycle Paywalls Paywall Pattern (70 templates)","url":"https://aipaywalls.com/patterns/weekly-subscription"},{"@type":"ListItem","position":4,"name":"Multi-Tier & Plan Comparison Paywalls Paywall Pattern (176 templates)","url":"https://aipaywalls.com/patterns/plan-comparison"},{"@type":"ListItem","position":5,"name":"Trial Timeline & Reminder-Toggle Paywalls Paywall Pattern (10 templates)","url":"https://aipaywalls.com/patterns/trial-reminder"},{"@type":"ListItem","position":6,"name":"Benefit Stack & Feature Checklist Paywalls Paywall Pattern (239 templates)","url":"https://aipaywalls.com/patterns/feature-checklist"},{"@type":"ListItem","position":7,"name":"Social Proof, Ratings & Review Paywalls Paywall Pattern (92 templates)","url":"https://aipaywalls.com/patterns/social-proof"},{"@type":"ListItem","position":8,"name":"Hard Paywalls, Quota Limits & Feature Gates Paywall Pattern (7 templates)","url":"https://aipaywalls.com/patterns/hard-gate"},{"@type":"ListItem","position":9,"name":"Annual Switch, Add-On & Win-Back Offers Paywall Pattern (17 templates)","url":"https://aipaywalls.com/patterns/upsell-winback"},{"@type":"ListItem","position":10,"name":"Multi-Screen Onboarding & Save Funnels Paywall Pattern (15 templates)","url":"https://aipaywalls.com/patterns/multi-screen-funnel"},{"@type":"ListItem","position":11,"name":"Onboarding, Surveys & Announcement Walls Paywall Pattern (16 templates)","url":"https://aipaywalls.com/patterns/onboarding-primer"},{"@type":"ListItem","position":12,"name":"Sign-In & Account Creation Walls Paywall Pattern (10 templates)","url":"https://aipaywalls.com/patterns/sign-in-auth"},{"@type":"ListItem","position":13,"name":"Lovable Paywall Design & Prompt Guide","url":"https://aipaywalls.com/tools/lovable"},{"@type":"ListItem","position":14,"name":"Replit Paywall Design & Prompt Guide","url":"https://aipaywalls.com/tools/replit"},{"@type":"ListItem","position":15,"name":"Emergent Paywall Design & Prompt Guide","url":"https://aipaywalls.com/tools/emergent"},{"@type":"ListItem","position":16,"name":"Bolt.new Paywall Design & Prompt Guide","url":"https://aipaywalls.com/tools/bolt"},{"@type":"ListItem","position":17,"name":"v0 by Vercel Paywall Design & Prompt Guide","url":"https://aipaywalls.com/tools/v0"},{"@type":"ListItem","position":18,"name":"Rork Paywall Design & Prompt Guide","url":"https://aipaywalls.com/tools/rork"},{"@type":"ListItem","position":19,"name":"Google Antigravity Paywall Design & Prompt Guide","url":"https://aipaywalls.com/tools/antigravity"},{"@type":"ListItem","position":20,"name":"Claude Code Paywall Design & Prompt Guide","url":"https://aipaywalls.com/tools/claude-code"},{"@type":"ListItem","position":21,"name":"Cursor Paywall Design & Prompt Guide","url":"https://aipaywalls.com/tools/cursor"},{"@type":"ListItem","position":22,"name":"Windsurf Paywall Design & Prompt Guide","url":"https://aipaywalls.com/tools/windsurf"},{"@type":"ListItem","position":23,"name":"VS Code & GitHub Copilot Paywall Design & Prompt Guide","url":"https://aipaywalls.com/tools/copilot"},{"@type":"ListItem","position":24,"name":"OpenAI Codex Paywall Design & Prompt Guide","url":"https://aipaywalls.com/tools/codex"},{"@type":"ListItem","position":25,"name":"ChatGPT Paywall Design & Prompt Guide","url":"https://aipaywalls.com/tools/chatgpt"},{"@type":"ListItem","position":26,"name":"Claude Paywall Design & Prompt Guide","url":"https://aipaywalls.com/tools/claude"},{"@type":"ListItem","position":27,"name":"Perplexity Paywall Design & Prompt Guide","url":"https://aipaywalls.com/tools/perplexity"},{"@type":"ListItem","position":28,"name":"Google Gemini Paywall Design & Prompt Guide","url":"https://aipaywalls.com/tools/gemini"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is AIPaywalls (aipaywalls.com) and how does it relate to this GitHub Pages hub?","acceptedAnswer":{"@type":"Answer","text":"aipaywalls.github.io is the open-source developer & designer cheat-sheet indexing 12 mobile/web paywall conversion patterns, 16 AI & vibe-coding prompt guides, and 25 app verticals. All 427 live interactive native templates and the free App-Store-URL AI Paywall Generator run at https://aipaywalls.com."}},{"@type":"Question","name":"Are the 427 templates static PNG screenshots or live editable native components?","acceptedAnswer":{"@type":"Answer","text":"Unlike static screenshot galleries, every entry on aipaywalls.com is a live structured paywall or multi-screen funnel definition (350 full walls/funnels + 77 modular UI blocks) with extracted copy transcripts, light/dark preview, and one-click import into BillDog Studio for SwiftUI, Jetpack Compose, React Native, Expo, Flutter, Capacitor, and Web."}},{"@type":"Question","name":"How do AI coding agents (Cursor, Claude Code, Antigravity, Codex, Lovable) read AIPaywalls?","acceptedAnswer":{"@type":"Answer","text":"Every route on aipaywalls.com exposes a clean .md Markdown mirror (or content negotiation via Accept: text/markdown), categorized /llms.txt and /llms-full.txt indexes, /api/catalog.json, /api/tools.json, and MCP server discovery pointing to https://docs.billdog.io/mcp and https://api.billdog.io/mcp."}},{"@type":"Question","name":"How do aipaywalls.com/tools/{tool} and billdog.io/ai/{tool} differ?","acceptedAnswer":{"@type":"Answer","text":"aipaywalls.com/tools/{tool} covers paywall UI design, layout mechanics, copy teardowns, and visual templates for each AI builder, whereas billdog.io/ai/{tool} covers full-stack SDK & 65-tool OAuth 2.1 MCP integration across subscriptions, ClickHouse product analytics, session replay, feature flags, A/B experiments, and surveys."}}]}</script>
+<style>
+  :root {
+    --bg: #ffffff; --fg: #0f172a; --muted: #475569; --line: #e2e8f0; --card: #ffffff;
+    --soft: #f8fafc; --primary: #4f46e5; --primary-ink: #4338ca; --primary-soft: #eef2ff;
+    --accent: #0ea5e9; --code-bg: #0f172a; --code-fg: #e2e8f0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #090d16; --fg: #f8fafc; --muted: #94a3b8; --line: #1e293b; --card: #0f172a;
+      --soft: #111827; --primary: #818cf8; --primary-ink: #a5b4fc; --primary-soft: #1e1b4b;
+      --accent: #38bdf8; --code-bg: #020617; --code-fg: #e2e8f0;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; -webkit-font-smoothing: antialiased; }
+  a { color: var(--primary-ink); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { max-width: 1140px; margin: 0 auto; padding: 0 16px; }
+  header.top { position: sticky; top: 0; z-index: 20; background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+  .nav { display: flex; align-items: center; justify-content: space-between; min-height: 60px; gap: 12px; flex-wrap: wrap; padding: 8px 0; }
+  .brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 800; color: var(--fg); font-size: 17px; letter-spacing: -0.02em; }
+  .brand img { width: 28px; height: 28px; }
+  .brand-sub { font-weight: 500; font-size: 12px; color: var(--muted); border-left: 1px solid var(--line); padding-left: 8px; }
+  .nav-links { display: flex; gap: 16px; font-size: 14px; align-items: center; flex-wrap: wrap; }
+  .nav-links a { color: var(--muted); font-weight: 500; }
+  .nav-links a:hover { color: var(--fg); text-decoration: none; }
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px; border-radius: 10px; padding: 10px 16px; font-weight: 600; font-size: 14px; border: 1px solid transparent; cursor: pointer; }
+  .btn:hover { text-decoration: none; }
+  .btn-primary { background: var(--primary); color: #fff; }
+  @media (prefers-color-scheme: dark) { .btn-primary { color: #090d16; } }
+  .btn-primary:hover { filter: brightness(1.06); }
+  .btn-ghost { border-color: var(--line); color: var(--fg); background: var(--card); }
+  .btn-ghost:hover { border-color: var(--primary); }
+  .hero { text-align: center; padding: 64px 0 36px; position: relative; overflow: hidden; }
+  .hero::before { content: ""; position: absolute; inset: -40px 0 auto; height: 340px; background: radial-gradient(620px 240px at 50% 25%, color-mix(in srgb, var(--primary) 16%, transparent), transparent 72%); z-index: -1; }
+  .eyebrow { display: inline-block; font: 600 12px/1.3 ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: .06em; text-transform: uppercase; color: var(--primary-ink); background: var(--primary-soft); border: 1px solid color-mix(in srgb, var(--primary) 32%, transparent); padding: 7px 14px; border-radius: 999px; }
+  h1 { font-size: clamp(32px, 5.4vw, 54px); line-height: 1.08; letter-spacing: -0.03em; margin: 18px auto 16px; max-width: 860px; }
+  .lead { color: var(--muted); font-size: clamp(16px, 2vw, 19px); max-width: 760px; margin: 0 auto 26px; }
+  .ctas { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; max-width: 880px; margin: 32px auto 0; }
+  .stat { border: 1px solid var(--line); background: var(--card); border-radius: 14px; padding: 14px 12px; }
+  .stat strong { display: block; font-size: 24px; letter-spacing: -0.02em; color: var(--fg); }
+  .stat span { font-size: 12px; color: var(--muted); }
+  section { padding: 40px 0; border-top: 1px solid color-mix(in srgb, var(--line) 60%, transparent); }
+  h2 { font-size: clamp(24px, 3.2vw, 30px); letter-spacing: -0.02em; margin: 0 0 8px; }
+  .sub { color: var(--muted); margin: 0 0 22px; font-size: 15px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
+  .chip { border: 1px solid var(--line); background: var(--card); color: var(--fg); border-radius: 999px; padding: 6px 14px; font: inherit; font-size: 13px; font-weight: 500; cursor: pointer; }
+  .chip.on { background: var(--primary); border-color: var(--primary); color: #fff; }
+  @media (prefers-color-scheme: dark) { .chip.on { color: #090d16; font-weight: 600; } }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 16px; }
+  .card { display: flex; flex-direction: column; background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 18px; color: var(--fg); transition: border-color .15s, transform .15s; min-width: 0; }
+  a.card:hover, article.card:hover { text-decoration: none; border-color: color-mix(in srgb, var(--primary) 50%, var(--line)); transform: translateY(-2px); }
+  .card[hidden] { display: none; }
+  .card-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 12px; margin-bottom: 10px; flex-wrap: wrap; }
+  .tag { color: var(--primary-ink); font-weight: 600; background: var(--primary-soft); padding: 2px 8px; border-radius: 999px; }
+  .plat { color: var(--muted); font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; }
+  .card h3 { font-size: 17px; line-height: 1.3; margin: 0 0 8px; }
+  .card h3 a { color: var(--fg); }
+  .card h3 a:hover { color: var(--primary-ink); text-decoration: none; }
+  .card p { color: var(--muted); font-size: 13.5px; margin: 0 0 14px; flex: 1; }
+  .card-foot { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 12.5px; color: var(--muted); font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+  .go { color: var(--primary-ink); font-weight: 600; font-family: ui-sans-serif, system-ui, sans-serif; }
+  .card-links { display: flex; flex-wrap: wrap; gap: 8px; padding-top: 10px; border-top: 1px solid var(--line); }
+  .pill-link { font-size: 12px; font-weight: 600; padding: 5px 10px; border-radius: 8px; border: 1px solid var(--line); color: var(--fg); background: var(--soft); }
+  .pill-link.primary { border-color: color-mix(in srgb, var(--primary) 40%, var(--line)); color: var(--primary-ink); background: var(--primary-soft); }
+  .pill-link:hover { text-decoration: none; border-color: var(--primary); }
+  .tabs { display: flex; gap: 4px; flex-wrap: wrap; border-bottom: 1px solid var(--line); margin-bottom: 14px; }
+  .tabs button { background: none; border: 0; border-bottom: 2px solid transparent; padding: 10px 12px; font: inherit; font-size: 13.5px; color: var(--muted); cursor: pointer; }
+  .tabs button[aria-selected="true"] { color: var(--fg); border-bottom-color: var(--primary); font-weight: 600; }
+  .code { border-radius: 14px; overflow: hidden; border: 1px solid var(--line); }
+  .code-bar { display: flex; justify-content: space-between; align-items: center; gap: 10px; background: var(--soft); padding: 9px 14px; font-size: 12px; color: var(--muted); }
+  .copy { font: inherit; font-size: 12px; font-weight: 600; background: var(--card); border: 1px solid var(--line); border-radius: 6px; padding: 4px 10px; color: var(--fg); cursor: pointer; shrink: 0; }
+  pre { margin: 0; background: var(--code-bg); color: var(--code-fg); padding: 16px; overflow-x: auto; font: 12.5px/1.6 ui-monospace, SFMono-Regular, Menlo, monospace; white-space: pre-wrap; word-break: break-word; }
+  .cats { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 10px; }
+  .cat { display: flex; justify-content: space-between; align-items: center; gap: 8px; border: 1px solid var(--line); border-radius: 10px; padding: 10px 13px; background: var(--card); color: var(--fg); font-size: 13.5px; font-weight: 500; }
+  .cat:hover { text-decoration: none; border-color: var(--primary); }
+  .cat-count { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; color: var(--muted); background: var(--soft); padding: 2px 7px; border-radius: 999px; }
+  .repos { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 12px; }
+  .repo { display: flex; flex-direction: column; gap: 4px; border: 1px solid var(--line); border-radius: 12px; padding: 15px 16px; color: var(--muted); font-size: 13.5px; background: var(--card); }
+  .repo:hover { text-decoration: none; border-color: var(--primary); }
+  .repo-name { color: var(--fg); font-weight: 600; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13.5px; }
+  .faqs { display: grid; gap: 10px; max-width: 860px; }
+  details.faq { border: 1px solid var(--line); border-radius: 12px; background: var(--card); padding: 14px 16px; }
+  details.faq summary { cursor: pointer; font-weight: 600; font-size: 15px; color: var(--fg); }
+  details.faq p { margin: 10px 0 0; color: var(--muted); font-size: 14px; }
+  footer { border-top: 1px solid var(--line); margin-top: 32px; padding: 28px 0 44px; color: var(--muted); font-size: 13px; }
+  .foot-row { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 10px; }
+  .disclaimer { font-size: 12px; color: var(--muted); margin: 0; }
+  @media (max-width: 640px) {
+    .hide-sm { display: none; }
+    .hero { padding-top: 42px; }
+    .grid, .repos, .cats { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="https://aipaywalls.com/?utm_source=github_pages&utm_medium=referral&utm_campaign=aipaywalls_hub">
+      <img src="logo.svg" alt="" width="28" height="28">
+      <span>AIPaywalls</span>
+      <span class="brand-sub">by BillDog</span>
+    </a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="#patterns">12 UX Patterns</a>
+      <a href="#ai-tools">16 AI Tools</a>
+      <a class="hide-sm" href="#prompts">Agent Prompts</a>
+      <a class="hide-sm" href="#categories">25 Categories</a>
+      <a href="https://aipaywalls.com/generator?utm_source=github_pages&utm_medium=referral&utm_campaign=aipaywalls_hub">Free AI Generator →</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <div class="hero">
+      <span class="eyebrow">Open Paywall UX &amp; Vibe-Coding Reference · Updated <time datetime="2026-12-25">2026-12-25</time></span>
+      <h1>Mobile &amp; AI App Paywall UX Playbook</h1>
+      <p class="lead">An open developer &amp; designer cheat-sheet indexing <strong>12 proven subscription conversion patterns</strong>, <strong>16 AI coding &amp; vibe-builder workflows</strong>, and <strong>427 live interactive native templates</strong> (SwiftUI, Jetpack Compose, Expo, Flutter &amp; Web).</p>
+      <div class="ctas">
+        <a class="btn btn-primary" href="https://aipaywalls.com/templates?utm_source=github_pages&utm_medium=referral&utm_campaign=aipaywalls_hub">Explore All 427 Live Templates →</a>
+        <a class="btn btn-ghost" href="https://aipaywalls.com/generator?utm_source=github_pages&utm_medium=referral&utm_campaign=aipaywalls_hub">Generate from App Store URL</a>
+        <a class="btn btn-ghost" href="https://billdog.io/ai?utm_source=github_pages&utm_medium=referral&utm_campaign=aipaywalls_hub">1-SDK &amp; 65-Tool MCP Stack</a>
+      </div>
+      <div class="stats" aria-label="Catalog statistics">
+        <div class="stat"><strong>427</strong><span>Editable Native Templates</span></div>
+        <div class="stat"><strong>12</strong><span>Conversion UX Mechanics</span></div>
+        <div class="stat"><strong>16</strong><span>AI &amp; Vibe-Coding Guides</span></div>
+        <div class="stat"><strong>25</strong><span>App Store Verticals</span></div>
+      </div>
+    </div>
+
+    <section id="patterns" aria-labelledby="patterns-h">
+      <h2 id="patterns-h">1. Subscription Paywall Conversion Patterns (12)</h2>
+      <p class="sub">Every pattern links directly to live interactive mobile/web previews, extracted microcopy transcripts, and clean <code>.md</code> agent specs on <strong>aipaywalls.com</strong>.</p>
+      <div class="chips" role="group" aria-label="Filter patterns">
+        <button type="button" class="chip on" data-pfilter="all" aria-pressed="true">All (12)</button>
+        <button type="button" class="chip" data-pfilter="pricing" aria-pressed="false">Trial &amp; Pricing</button>
+        <button type="button" class="chip" data-pfilter="trust" aria-pressed="false">Trust &amp; Value Proof</button>
+        <button type="button" class="chip" data-pfilter="funnels" aria-pressed="false">Funnels, Onboarding &amp; Gates</button>
+      </div>
+      <div class="grid" id="pattern-grid">
+      <a class="card" href="https://aipaywalls.com/patterns/feature-checklist?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub" data-group="trust">
+        <div class="card-top"><span class="tag">Value Clarity</span><span class="plat">239 templates</span></div>
+        <h3>Benefit Stack &amp; Feature Checklist Paywalls</h3>
+        <p>3-5 outcome-focused bullets scanning in under 2 seconds before the plan selector.</p>
+        <div class="card-foot"><span>/patterns/feature-checklist</span><span class="go">Inspect pattern →</span></div>
+      </a>
+      <a class="card" href="https://aipaywalls.com/patterns/plan-comparison?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub" data-group="pricing">
+        <div class="card-top"><span class="tag">Tier Anchoring</span><span class="plat">176 templates</span></div>
+        <h3>Multi-Tier &amp; Plan Comparison Paywalls</h3>
+        <p>Side-by-side or stacked 2-3 tier cards steering price-sensitive vs power subscribers.</p>
+        <div class="card-foot"><span>/patterns/plan-comparison</span><span class="go">Inspect pattern →</span></div>
+      </a>
+      <a class="card" href="https://aipaywalls.com/patterns/annual-savings?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub" data-group="pricing">
+        <div class="card-top"><span class="tag">LTV Lift</span><span class="plat">149 templates</span></div>
+        <h3>Annual Plan &amp; Savings Anchor Paywalls</h3>
+        <p>Per-month equivalent math + savings badge shifting buyers from monthly churn to annual LTV.</p>
+        <div class="card-foot"><span>/patterns/annual-savings</span><span class="go">Inspect pattern →</span></div>
+      </a>
+      <a class="card" href="https://aipaywalls.com/patterns/free-trial?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub" data-group="pricing">
+        <div class="card-top"><span class="tag">Zero-Risk Entry</span><span class="plat">140 templates</span></div>
+        <h3>Free Trial Paywalls</h3>
+        <p>3-day or 7-day trial framing with explicit $0-due-today microcopy above the OS sheet.</p>
+        <div class="card-foot"><span>/patterns/free-trial</span><span class="go">Inspect pattern →</span></div>
+      </a>
+      <a class="card" href="https://aipaywalls.com/patterns/social-proof?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub" data-group="trust">
+        <div class="card-top"><span class="tag">Trust Signal</span><span class="plat">92 templates</span></div>
+        <h3>Social Proof, Ratings &amp; Review Paywalls</h3>
+        <p>App Store rating badges, user counts, and short review quotes disarming purchase hesitation.</p>
+        <div class="card-foot"><span>/patterns/social-proof</span><span class="go">Inspect pattern →</span></div>
+      </a>
+      <a class="card" href="https://aipaywalls.com/patterns/weekly-subscription?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub" data-group="pricing">
+        <div class="card-top"><span class="tag">AI / Utility Fit</span><span class="plat">70 templates</span></div>
+        <h3>Weekly &amp; Short-Cycle Paywalls</h3>
+        <p>Low-commitment weekly access popular across high-compute AI assistants and photo/video tools.</p>
+        <div class="card-foot"><span>/patterns/weekly-subscription</span><span class="go">Inspect pattern →</span></div>
+      </a>
+      <a class="card" href="https://aipaywalls.com/patterns/upsell-winback?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub" data-group="funnels">
+        <div class="card-top"><span class="tag">Expansion &amp; Save</span><span class="plat">17 templates</span></div>
+        <h3>Annual Switch, Add-On &amp; Win-Back Offers</h3>
+        <p>Discounted save offers, annual upgrade prompts, and lapsed-subscriber win-back walls.</p>
+        <div class="card-foot"><span>/patterns/upsell-winback</span><span class="go">Inspect pattern →</span></div>
+      </a>
+      <a class="card" href="https://aipaywalls.com/patterns/onboarding-primer?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub" data-group="funnels">
+        <div class="card-top"><span class="tag">Activation Flow</span><span class="plat">16 templates</span></div>
+        <h3>Onboarding, Surveys &amp; Announcement Walls</h3>
+        <p>Goal-setting primers warming up intent right before presenting the first-session paywall.</p>
+        <div class="card-foot"><span>/patterns/onboarding-primer</span><span class="go">Inspect pattern →</span></div>
+      </a>
+      <a class="card" href="https://aipaywalls.com/patterns/multi-screen-funnel?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub" data-group="funnels">
+        <div class="card-top"><span class="tag">Multi-Step Flow</span><span class="plat">15 templates</span></div>
+        <h3>Multi-Screen Onboarding &amp; Save Funnels</h3>
+        <p>2-5 step interactive quiz -&gt; personalized plan recommendation -&gt; tailored checkout screen.</p>
+        <div class="card-foot"><span>/patterns/multi-screen-funnel</span><span class="go">Inspect pattern →</span></div>
+      </a>
+      <a class="card" href="https://aipaywalls.com/patterns/trial-reminder?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub" data-group="trust">
+        <div class="card-top"><span class="tag">Anti-Churn Trust</span><span class="plat">10 templates</span></div>
+        <h3>Trial Timeline &amp; Reminder-Toggle Paywalls</h3>
+        <p>3-step Today / Reminder / Billing Day timeline proven to lift trial start rates and cut refunds.</p>
+        <div class="card-foot"><span>/patterns/trial-reminder</span><span class="go">Inspect pattern →</span></div>
+      </a>
+      <a class="card" href="https://aipaywalls.com/patterns/sign-in-auth?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub" data-group="funnels">
+        <div class="card-top"><span class="tag">Identity + Sync</span><span class="plat">10 templates</span></div>
+        <h3>Sign-In &amp; Account Creation Walls</h3>
+        <p>Account creation &amp; cross-device entitlement sync gates paired cleanly with paid tiers.</p>
+        <div class="card-foot"><span>/patterns/sign-in-auth</span><span class="go">Inspect pattern →</span></div>
+      </a>
+      <a class="card" href="https://aipaywalls.com/patterns/hard-gate?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub" data-group="funnels">
+        <div class="card-top"><span class="tag">High-COGS AI Gate</span><span class="plat">7 templates</span></div>
+        <h3>Hard Paywalls, Quota Limits &amp; Feature Gates</h3>
+        <p>Non-dismissible or quota-exhausted paywalls protecting expensive LLM/GPU inference endpoints.</p>
+        <div class="card-foot"><span>/patterns/hard-gate</span><span class="go">Inspect pattern →</span></div>
+      </a>
+      </div>
+    </section>
+
+    <section id="ai-tools" aria-labelledby="tools-h">
+      <h2 id="tools-h">2. AI Coding Agents &amp; Vibe-Builder Playbooks (16)</h2>
+      <p class="sub">Each tool has two complementary guides: <strong>Paywall UI &amp; Copy Prompts</strong> on <code>aipaywalls.com</code> and <strong>Full-Stack Billing, Analytics &amp; Feature Flags</strong> on <code>billdog.io</code>.</p>
+      <div class="chips" role="group" aria-label="Filter AI tools">
+        <button type="button" class="chip on" data-tfilter="all" aria-pressed="true">All (16)</button>
+        <button type="button" class="chip" data-tfilter="vibe-builders" aria-pressed="false">Vibe Builders (6)</button>
+        <button type="button" class="chip" data-tfilter="coding-agents" aria-pressed="false">Coding IDEs &amp; CLI Agents (6)</button>
+        <button type="button" class="chip" data-tfilter="chat-assistants" aria-pressed="false">AI Copilots (4)</button>
+      </div>
+      <div class="grid" id="tool-grid">
+      <article class="card tool-card" data-cluster="vibe-builders">
+        <div class="card-top"><span class="tag">Vibe Builder</span><span class="plat">aipaywalls.com/lovable</span></div>
+        <h3><a href="https://aipaywalls.com/tools/lovable?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub">Lovable</a></h3>
+        <p>Add remote paywalls, free trials, and subscriptions to a Lovable app using @billdog.io/web for Stripe or @billdog.io/capacitor for iOS &amp; Android.</p>
+        <div class="card-links">
+          <a class="pill-link primary" href="https://aipaywalls.com/tools/lovable?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub">Paywall UI &amp; Prompts →</a>
+          <a class="pill-link" href="https://billdog.io/ai/lovable?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub">SDK &amp; MCP Stack →</a>
+        </div>
+      </article>
+      <article class="card tool-card" data-cluster="vibe-builders">
+        <div class="card-top"><span class="tag">Vibe Builder</span><span class="plat">aipaywalls.com/replit</span></div>
+        <h3><a href="https://aipaywalls.com/tools/replit?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub">Replit</a></h3>
+        <p>Build remote mobile and web subscription paywalls in Replit Agent using @billdog.io/web for React apps or @billdog.io/expo for Expo iOS &amp; Android builds.</p>
+        <div class="card-links">
+          <a class="pill-link primary" href="https://aipaywalls.com/tools/replit?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub">Paywall UI &amp; Prompts →</a>
+          <a class="pill-link" href="https://billdog.io/ai/replit?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub">SDK &amp; MCP Stack →</a>
+        </div>
+      </article>
+      <article class="card tool-card" data-cluster="vibe-builders">
+        <div class="card-top"><span class="tag">Vibe Builder</span><span class="plat">aipaywalls.com/emergent</span></div>
+        <h3><a href="https://aipaywalls.com/tools/emergent?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub">Emergent</a></h3>
+        <p>Monetize full-stack web and Expo mobile apps built in Emergent with remote BillDog paywalls, free trials, Stripe web billing, and native mobile IAP.</p>
+        <div class="card-links">
+          <a class="pill-link primary" href="https://aipaywalls.com/tools/emergent?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub">Paywall UI &amp; Prompts →</a>
+          <a class="pill-link" href="https://billdog.io/ai/emergent?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub">SDK &amp; MCP Stack →</a>
+        </div>
+      </article>
+      <article class="card tool-card" data-cluster="vibe-builders">
+        <div class="card-top"><span class="tag">Vibe Builder</span><span class="plat">aipaywalls.com/bolt</span></div>
+        <h3><a href="https://aipaywalls.com/tools/bolt?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub">Bolt.new</a></h3>
+        <p>Wire subscription paywalls into Bolt.new React web apps and Bolt Expo mobile projects with @billdog.io/web, @billdog.io/expo, and editable templates.</p>
+        <div class="card-links">
+          <a class="pill-link primary" href="https://aipaywalls.com/tools/bolt?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub">Paywall UI &amp; Prompts →</a>
+          <a class="pill-link" href="https://billdog.io/ai/bolt?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub">SDK &amp; MCP Stack →</a>
+        </div>
+      </article>
+      <article class="card tool-card" data-cluster="vibe-builders">
+        <div class="card-top"><span class="tag">Vibe Builder</span><span class="plat">aipaywalls.com/v0</span></div>
+        <h3><a href="https://aipaywalls.com/tools/v0?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub">v0 by Vercel</a></h3>
+        <p>Turn v0 by Vercel Next.js pricing screens into working subscription paywalls using @billdog.io/web, remote offerings, and live entitlement checks.</p>
+        <div class="card-links">
+          <a class="pill-link primary" href="https://aipaywalls.com/tools/v0?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub">Paywall UI &amp; Prompts →</a>
+          <a class="pill-link" href="https://billdog.io/ai/v0?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub">SDK &amp; MCP Stack →</a>
+        </div>
+      </article>
+      <article class="card tool-card" data-cluster="vibe-builders">
+        <div class="card-top"><span class="tag">Vibe Builder</span><span class="plat">aipaywalls.com/rork</span></div>
+        <h3><a href="https://aipaywalls.com/tools/rork?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub">Rork</a></h3>
+        <p>Ship App Store and Google Play subscription paywalls in Rork and Expo mobile vibe-coding builders using @billdog.io/expo and 427+ native templates.</p>
+        <div class="card-links">
+          <a class="pill-link primary" href="https://aipaywalls.com/tools/rork?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub">Paywall UI &amp; Prompts →</a>
+          <a class="pill-link" href="https://billdog.io/ai/rork?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub">SDK &amp; MCP Stack →</a>
+        </div>
+      </article>
+      <article class="card tool-card" data-cluster="coding-agents">
+        <div class="card-top"><span class="tag">Coding Agent / IDE</span><span class="plat">aipaywalls.com/antigravity</span></div>
+        <h3><a href="https://aipaywalls.com/tools/antigravity?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub">Google Antigravity</a></h3>
+        <p>Install the official BillDog plugin in Google Antigravity (agy) to design native paywalls, wire StoreKit/Play/Web SDKs, and run A/B tests via MCP.</p>
+        <div class="card-links">
+          <a class="pill-link primary" href="https://aipaywalls.com/tools/antigravity?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub">Paywall UI &amp; Prompts →</a>
+          <a class="pill-link" href="https://billdog.io/ai/antigravity?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub">SDK &amp; MCP Stack →</a>
+        </div>
+      </article>
+      <article class="card tool-card" data-cluster="coding-agents">
+        <div class="card-top"><span class="tag">Coding Agent / IDE</span><span class="plat">aipaywalls.com/claude-code</span></div>
+        <h3><a href="https://aipaywalls.com/tools/claude-code?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub">Claude Code</a></h3>
+        <p>Install the BillDog plugin in Anthropic Claude Code to create mobile &amp; web paywalls from 427+ templates, wire StoreKit/Play SDKs, and run A/B tests.</p>
+        <div class="card-links">
+          <a class="pill-link primary" href="https://aipaywalls.com/tools/claude-code?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub">Paywall UI &amp; Prompts →</a>
+          <a class="pill-link" href="https://billdog.io/ai/claude-code?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub">SDK &amp; MCP Stack →</a>
+        </div>
+      </article>
+      <article class="card tool-card" data-cluster="coding-agents">
+        <div class="card-top"><span class="tag">Coding Agent / IDE</span><span class="plat">aipaywalls.com/cursor</span></div>
+        <h3><a href="https://aipaywalls.com/tools/cursor?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub">Cursor</a></h3>
+        <p>Connect Cursor to BillDog's one-click MCP server to generate native mobile &amp; web paywalls, wire StoreKit 2 / Play Billing / Stripe, and run A/B tests.</p>
+        <div class="card-links">
+          <a class="pill-link primary" href="https://aipaywalls.com/tools/cursor?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub">Paywall UI &amp; Prompts →</a>
+          <a class="pill-link" href="https://billdog.io/ai/cursor?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub">SDK &amp; MCP Stack →</a>
+        </div>
+      </article>
+      <article class="card tool-card" data-cluster="coding-agents">
+        <div class="card-top"><span class="tag">Coding Agent / IDE</span><span class="plat">aipaywalls.com/windsurf</span></div>
+        <h3><a href="https://aipaywalls.com/tools/windsurf?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub">Windsurf</a></h3>
+        <p>Configure BillDog MCP in Windsurf Cascade (serverUrl) to design mobile &amp; web paywalls, wire StoreKit/Play/Web SDKs, and manage subscription offerings.</p>
+        <div class="card-links">
+          <a class="pill-link primary" href="https://aipaywalls.com/tools/windsurf?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub">Paywall UI &amp; Prompts →</a>
+          <a class="pill-link" href="https://billdog.io/ai/windsurf?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub">SDK &amp; MCP Stack →</a>
+        </div>
+      </article>
+      <article class="card tool-card" data-cluster="coding-agents">
+        <div class="card-top"><span class="tag">Coding Agent / IDE</span><span class="plat">aipaywalls.com/copilot</span></div>
+        <h3><a href="https://aipaywalls.com/tools/copilot?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub">VS Code &amp; GitHub Copilot</a></h3>
+        <p>Install BillDog MCP in VS Code &amp; GitHub Copilot Agent Mode to scaffold mobile and web paywalls, wire native SDKs, and test subscription placements.</p>
+        <div class="card-links">
+          <a class="pill-link primary" href="https://aipaywalls.com/tools/copilot?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub">Paywall UI &amp; Prompts →</a>
+          <a class="pill-link" href="https://billdog.io/ai/copilot?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub">SDK &amp; MCP Stack →</a>
+        </div>
+      </article>
+      <article class="card tool-card" data-cluster="coding-agents">
+        <div class="card-top"><span class="tag">Coding Agent / IDE</span><span class="plat">aipaywalls.com/codex</span></div>
+        <h3><a href="https://aipaywalls.com/tools/codex?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub">OpenAI Codex</a></h3>
+        <p>Configure OpenAI Codex CLI and Codex Cloud agents with BillDog MCP and AGENTS.md rules to wire native mobile &amp; web paywalls and verify billing flows.</p>
+        <div class="card-links">
+          <a class="pill-link primary" href="https://aipaywalls.com/tools/codex?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub">Paywall UI &amp; Prompts →</a>
+          <a class="pill-link" href="https://billdog.io/ai/codex?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub">SDK &amp; MCP Stack →</a>
+        </div>
+      </article>
+      <article class="card tool-card" data-cluster="chat-assistants">
+        <div class="card-top"><span class="tag">AI Copilot</span><span class="plat">aipaywalls.com/chatgpt</span></div>
+        <h3><a href="https://aipaywalls.com/tools/chatgpt?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub">ChatGPT</a></h3>
+        <p>Use ChatGPT with the BillDog plugin and AIPaywalls.com Markdown teardowns to write high-converting mobile paywall copy, pricing tiers, and A/B tests.</p>
+        <div class="card-links">
+          <a class="pill-link primary" href="https://aipaywalls.com/tools/chatgpt?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub">Paywall UI &amp; Prompts →</a>
+          <a class="pill-link" href="https://billdog.io/ai/chatgpt?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub">SDK &amp; MCP Stack →</a>
+        </div>
+      </article>
+      <article class="card tool-card" data-cluster="chat-assistants">
+        <div class="card-top"><span class="tag">AI Copilot</span><span class="plat">aipaywalls.com/claude</span></div>
+        <h3><a href="https://aipaywalls.com/tools/claude?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub">Claude</a></h3>
+        <p>Connect Claude.ai &amp; Claude Desktop directly to BillDog MCP (https://api.billdog.io/mcp) to design native mobile paywalls, audit copy, and run A/B tests.</p>
+        <div class="card-links">
+          <a class="pill-link primary" href="https://aipaywalls.com/tools/claude?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub">Paywall UI &amp; Prompts →</a>
+          <a class="pill-link" href="https://billdog.io/ai/claude?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub">SDK &amp; MCP Stack →</a>
+        </div>
+      </article>
+      <article class="card tool-card" data-cluster="chat-assistants">
+        <div class="card-top"><span class="tag">AI Copilot</span><span class="plat">aipaywalls.com/perplexity</span></div>
+        <h3><a href="https://aipaywalls.com/tools/perplexity?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub">Perplexity</a></h3>
+        <p>Connect Perplexity Pro/Max to BillDog's Remote OAuth MCP server and benchmark competitor app pricing, trial patterns, and paywalls on AIPaywalls.com.</p>
+        <div class="card-links">
+          <a class="pill-link primary" href="https://aipaywalls.com/tools/perplexity?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub">Paywall UI &amp; Prompts →</a>
+          <a class="pill-link" href="https://billdog.io/ai/perplexity?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub">SDK &amp; MCP Stack →</a>
+        </div>
+      </article>
+      <article class="card tool-card" data-cluster="chat-assistants">
+        <div class="card-top"><span class="tag">AI Copilot</span><span class="plat">aipaywalls.com/gemini</span></div>
+        <h3><a href="https://aipaywalls.com/tools/gemini?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub">Google Gemini</a></h3>
+        <p>Connect Gemini CLI to BillDog MCP and feed AIPaywalls.com's full Markdown corpus into Google Gemini to design Android, iOS, Flutter, and Web paywalls.</p>
+        <div class="card-links">
+          <a class="pill-link primary" href="https://aipaywalls.com/tools/gemini?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub">Paywall UI &amp; Prompts →</a>
+          <a class="pill-link" href="https://billdog.io/ai/gemini?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub">SDK &amp; MCP Stack →</a>
+        </div>
+      </article>
+      </div>
+    </section>
+
+    <section id="prompts" aria-labelledby="prompts-h">
+      <h2 id="prompts-h">3. Copy-Paste Agent Configs, Prompts &amp; JSON/Markdown Feeds</h2>
+      <p class="sub">Connect your coding agent to live paywall specs and BillDog&apos;s OAuth 2.1 MCP server without hardcoding secret keys.</p>
+      <div class="tabs" role="tablist" aria-label="Agent configuration snippets"><button type="button" role="tab" aria-selected="true" aria-controls="panel-cursor" id="tab-cursor" data-tab="cursor">Cursor &amp; Windsurf</button><button type="button" role="tab" aria-selected="false" aria-controls="panel-cli" id="tab-cli" data-tab="cli">Claude Code &amp; Antigravity</button><button type="button" role="tab" aria-selected="false" aria-controls="panel-vibe" id="tab-vibe" data-tab="vibe">Lovable, Bolt.new &amp; v0</button><button type="button" role="tab" aria-selected="false" aria-controls="panel-feeds" id="tab-feeds" data-tab="feeds">JSON, Markdown &amp; LLMs.txt</button></div>
+      <div class="code" id="panel-cursor" role="tabpanel" aria-labelledby="tab-cursor">
+        <div class="code-bar"><span>.cursor/mcp.json + Prompt — Clone a verified native paywall template</span><button type="button" class="copy" aria-label="Copy Cursor &amp; Windsurf snippet">Copy</button></div>
+        <pre><code>{
+  &quot;mcpServers&quot;: {
+    &quot;billdog&quot;: { &quot;url&quot;: &quot;https://api.billdog.io/mcp&quot; },
+    &quot;billdog-docs&quot;: { &quot;url&quot;: &quot;https://docs.billdog.io/mcp&quot; }
+  }
+}
+
+# Prompt in Cursor Agent Mode (for Windsurf use &quot;serverUrl&quot; instead of &quot;url&quot;):
+Read https://aipaywalls.com/tools/cursor.md and list matching trial-reminder templates via list_templates on @billdog. Instantiate an inactive draft with create_paywall_from_template, bind our live offering, and wire BillDog placement presentation using our bd_public_test_... env key.</code></pre>
+      </div>
+      <div class="code" id="panel-cli" role="tabpanel" aria-labelledby="tab-cli" hidden>
+        <div class="code-bar"><span>Official BillDog Plugin (MCP Server + 5 Skills + Safety Guardrails)</span><button type="button" class="copy" aria-label="Copy Claude Code &amp; Antigravity snippet">Copy</button></div>
+        <pre><code># Google Antigravity (agy):
+agy plugin install https://github.com/billdogai/billdog-mcp
+
+# Anthropic Claude Code:
+/plugin marketplace add billdogai/billdog-mcp
+/plugin install billdog@billdog
+
+# Prompt:
+Compare 3 high-converting AI assistant paywall specs from https://aipaywalls.com/categories/ai-apps.md, compile a draft paywall via design_paywall, and return a preview_paywall link before publishing.</code></pre>
+      </div>
+      <div class="code" id="panel-vibe" role="tabpanel" aria-labelledby="tab-vibe" hidden>
+        <div class="code-bar"><span>Vibe-Coding Prompt — Replace 5 fragile vendor keys with 1 @billdog.io/web key</span><button type="button" class="copy" aria-label="Copy Lovable, Bolt.new &amp; v0 snippet">Copy</button></div>
+        <pre><code>Read https://aipaywalls.com/patterns/trial-reminder.md for paywall hierarchy and https://billdog.io/docs/web.md for SDK wiring:
+1. Install @billdog.io/web and configure BillDog.configure({ apiKey }) once at startup using VITE_BILLDOG_PUBLIC_KEY (bd_public_test_... only; never bundle secret keys).
+2. Present our remote &quot;onboarding_paywall&quot; placement via BillDog.register(&quot;onboarding_paywall&quot;) or render live packages from BillDog.getCurrentOffering().
+3. Sync user identity with BillDog.logIn(user.id) + BillDog.reloadFeatureFlags() so billing, ClickHouse analytics, and feature flags share one profile.</code></pre>
+      </div>
+      <div class="code" id="panel-feeds" role="tabpanel" aria-labelledby="tab-feeds" hidden>
+        <div class="code-bar"><span>Zero-Auth Machine-Readable Feeds for Custom Agents &amp; RAG Pipelines</span><button type="button" class="copy" aria-label="Copy JSON, Markdown &amp; LLMs.txt snippet">Copy</button></div>
+        <pre><code># Structured JSON catalogs (CORS-enabled, application/json; charset=utf-8):
+curl -s https://aipaywalls.com/api/catalog.json | jq '.stats'
+curl -s https://aipaywalls.com/api/tools.json   | jq '.tools[].slug'
+curl -s https://billdog.io/api/ai-platforms.json | jq '.platforms[].canonicalPath'
+
+# Clean Markdown mirrors &amp; llms.txt indexes (or send Accept: text/markdown on any URL):
+curl -s https://aipaywalls.com/llms.txt
+curl -s -H &quot;Accept: text/markdown&quot; https://aipaywalls.com/patterns/trial-reminder</code></pre>
+      </div>
+    </section>
+
+    <section id="categories" aria-labelledby="categories-h">
+      <h2 id="categories-h">4. Browse by App Store Vertical (25 Categories)</h2>
+      <p class="sub">Compare real-world trial structures, weekly vs annual plan mixes, and onboarding flows by app category.</p>
+      <div class="cats">
+      <a class="cat" href="https://aipaywalls.com/categories/ai-apps?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub"><span class="cat-name">AI &amp; Assistant Apps</span><span class="cat-count">44</span></a>
+      <a class="cat" href="https://aipaywalls.com/categories/productivity?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub"><span class="cat-name">Productivity</span><span class="cat-count">37</span></a>
+      <a class="cat" href="https://aipaywalls.com/categories/health-and-fitness?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub"><span class="cat-name">Health &amp; Fitness</span><span class="cat-count">33</span></a>
+      <a class="cat" href="https://aipaywalls.com/categories/business?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub"><span class="cat-name">Business</span><span class="cat-count">24</span></a>
+      <a class="cat" href="https://aipaywalls.com/categories/graphics-and-design?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub"><span class="cat-name">Graphics &amp; Design</span><span class="cat-count">24</span></a>
+      <a class="cat" href="https://aipaywalls.com/categories/developer-tools?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub"><span class="cat-name">Developer Tools</span><span class="cat-count">22</span></a>
+      <a class="cat" href="https://aipaywalls.com/categories/lifestyle?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub"><span class="cat-name">Lifestyle</span><span class="cat-count">21</span></a>
+      <a class="cat" href="https://aipaywalls.com/categories/utilities?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub"><span class="cat-name">Utilities</span><span class="cat-count">21</span></a>
+      <a class="cat" href="https://aipaywalls.com/categories/photo-and-video?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub"><span class="cat-name">Photo &amp; Video</span><span class="cat-count">17</span></a>
+      <a class="cat" href="https://aipaywalls.com/categories/reference?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub"><span class="cat-name">Reference</span><span class="cat-count">16</span></a>
+      <a class="cat" href="https://aipaywalls.com/categories/education?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub"><span class="cat-name">Education</span><span class="cat-count">15</span></a>
+      <a class="cat" href="https://aipaywalls.com/categories/medical?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub"><span class="cat-name">Medical</span><span class="cat-count">15</span></a>
+      <a class="cat" href="https://aipaywalls.com/categories/entertainment?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub"><span class="cat-name">Entertainment</span><span class="cat-count">13</span></a>
+      <a class="cat" href="https://aipaywalls.com/categories/food-and-drink?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub"><span class="cat-name">Food &amp; Drink</span><span class="cat-count">13</span></a>
+      <a class="cat" href="https://aipaywalls.com/categories/navigation?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub"><span class="cat-name">Navigation</span><span class="cat-count">12</span></a>
+      <a class="cat" href="https://aipaywalls.com/categories/shopping?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub"><span class="cat-name">Shopping</span><span class="cat-count">10</span></a>
+      <a class="cat" href="https://aipaywalls.com/categories/social-networking?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub"><span class="cat-name">Social Networking</span><span class="cat-count">10</span></a>
+      <a class="cat" href="https://aipaywalls.com/categories/weather?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub"><span class="cat-name">Weather</span><span class="cat-count">8</span></a>
+      <a class="cat" href="https://aipaywalls.com/categories/finance?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub"><span class="cat-name">Finance</span><span class="cat-count">7</span></a>
+      <a class="cat" href="https://aipaywalls.com/categories/sports?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub"><span class="cat-name">Sports</span><span class="cat-count">7</span></a>
+      <a class="cat" href="https://aipaywalls.com/categories/games?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub"><span class="cat-name">Games</span><span class="cat-count">6</span></a>
+      <a class="cat" href="https://aipaywalls.com/categories/music?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub"><span class="cat-name">Music</span><span class="cat-count">6</span></a>
+      <a class="cat" href="https://aipaywalls.com/categories/travel?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub"><span class="cat-name">Travel</span><span class="cat-count">5</span></a>
+      <a class="cat" href="https://aipaywalls.com/categories/books?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub"><span class="cat-name">Books</span><span class="cat-count">4</span></a>
+      <a class="cat" href="https://aipaywalls.com/categories/news?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=aipaywalls_hub"><span class="cat-name">News</span><span class="cat-count">4</span></a>
+      </div>
+    </section>
+
+    <section id="open-source" aria-labelledby="oss-h">
+      <h2 id="oss-h">5. Open Feeds, SDKs &amp; Companion Hubs</h2>
+      <p class="sub">Machine-readable endpoints and open-source repositories powering AIPaywalls and BillDog.</p>
+      <div class="repos">
+        <a class="repo" href="https://aipaywalls.com/llms.txt"><span class="repo-name">aipaywalls.com/llms.txt</span><span>Categorized Markdown index of all 503 paywall templates, patterns, categories, and AI tool guides.</span></a>
+        <a class="repo" href="https://aipaywalls.com/api/catalog.json"><span class="repo-name">aipaywalls.com/api/catalog.json</span><span>Public CORS-enabled JSON catalog with template metadata, categories, patterns, and MCP pointers.</span></a>
+        <a class="repo" href="https://github.com/billdogai/billdog-mcp"><span class="repo-name">billdogai/billdog-mcp</span><span>Official 65-tool OAuth 2.1 MCP plugin &amp; skills for Claude Code, Cursor, VS Code, Windsurf, and Antigravity.</span></a>
+        <a class="repo" href="https://billdogai.github.io/"><span class="repo-name">billdogai.github.io</span><span>30+ hands-on step-by-step codelabs for StoreKit 2, Google Play Billing, Stripe, A/B tests, and feature flags.</span></a>
+        <a class="repo" href="https://github.com/billdogai/billdog-ios-spm"><span class="repo-name">billdogai/billdog-ios-spm</span><span>Native SwiftUI &amp; StoreKit 2 iOS SDK via Swift Package Manager.</span></a>
+        <a class="repo" href="https://github.com/billdogai/billdog-android-full"><span class="repo-name">billdogai/billdog-android-full</span><span>Modular Jetpack Compose &amp; Google Play Billing Android SDK on Maven Central (io.billdog).</span></a>
+      </div>
+    </section>
+
+    <section id="faq" aria-labelledby="faq-h">
+      <h2 id="faq-h">Frequently Asked Questions</h2>
+      <div class="faqs">
+      <details class="faq">
+        <summary>What is AIPaywalls (aipaywalls.com) and how does it relate to this GitHub Pages hub?</summary>
+        <p>aipaywalls.github.io is the open-source developer &amp; designer cheat-sheet indexing 12 mobile/web paywall conversion patterns, 16 AI &amp; vibe-coding prompt guides, and 25 app verticals. All 427 live interactive native templates and the free App-Store-URL AI Paywall Generator run at https://aipaywalls.com.</p>
+      </details>
+      <details class="faq">
+        <summary>Are the 427 templates static PNG screenshots or live editable native components?</summary>
+        <p>Unlike static screenshot galleries, every entry on aipaywalls.com is a live structured paywall or multi-screen funnel definition (350 full walls/funnels + 77 modular UI blocks) with extracted copy transcripts, light/dark preview, and one-click import into BillDog Studio for SwiftUI, Jetpack Compose, React Native, Expo, Flutter, Capacitor, and Web.</p>
+      </details>
+      <details class="faq">
+        <summary>How do AI coding agents (Cursor, Claude Code, Antigravity, Codex, Lovable) read AIPaywalls?</summary>
+        <p>Every route on aipaywalls.com exposes a clean .md Markdown mirror (or content negotiation via Accept: text/markdown), categorized /llms.txt and /llms-full.txt indexes, /api/catalog.json, /api/tools.json, and MCP server discovery pointing to https://docs.billdog.io/mcp and https://api.billdog.io/mcp.</p>
+      </details>
+      <details class="faq">
+        <summary>How do aipaywalls.com/tools/{tool} and billdog.io/ai/{tool} differ?</summary>
+        <p>aipaywalls.com/tools/{tool} covers paywall UI design, layout mechanics, copy teardowns, and visual templates for each AI builder, whereas billdog.io/ai/{tool} covers full-stack SDK &amp; 65-tool OAuth 2.1 MCP integration across subscriptions, ClickHouse product analytics, session replay, feature flags, A/B experiments, and surveys.</p>
+      </details>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-row">
+      <span>© AIPaywalls by <a href="https://billdog.io/?utm_source=github_pages&utm_medium=referral&utm_campaign=aipaywalls_hub">BillDog</a> · Native Paywall Templates, AI Generator &amp; Unified App Growth SDK.</span>
+      <span><a href="https://aipaywalls.com/?utm_source=github_pages&utm_medium=referral&utm_campaign=aipaywalls_hub">aipaywalls.com</a> · <a href="https://aipaywalls.com/llms.txt">llms.txt</a> · <a href="https://billdog.io/ai?utm_source=github_pages&utm_medium=referral&utm_campaign=aipaywalls_hub">billdog.io/ai</a> · <a href="https://billdogai.github.io/">Codelabs</a></span>
+    </div>
+    <p class="disclaimer">Independent sample paywall reconstructions and native templates modeled on publicly observable mobile subscription patterns. All third-party trademarks belong to their respective owners.</p>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    function bindChips(attr, gridId, itemAttr) {
+      var chips = document.querySelectorAll("[" + attr + "]");
+      var cards = document.querySelectorAll("#" + gridId + " [" + itemAttr + "]");
+      chips.forEach(function (chip) {
+        chip.addEventListener("click", function () {
+          var f = chip.getAttribute(attr);
+          chips.forEach(function (c) {
+            var on = c === chip;
+            c.classList.toggle("on", on);
+            c.setAttribute("aria-pressed", on ? "true" : "false");
+          });
+          cards.forEach(function (card) {
+            card.hidden = !(f === "all" || card.getAttribute(itemAttr) === f);
+          });
+        });
+      });
+    }
+    bindChips("data-pfilter", "pattern-grid", "data-group");
+    bindChips("data-tfilter", "tool-grid", "data-cluster");
+
+    var tabs = document.querySelectorAll("[role=tab]");
+    tabs.forEach(function (tab) {
+      tab.addEventListener("click", function () {
+        tabs.forEach(function (t) {
+          var on = t === tab;
+          t.setAttribute("aria-selected", on ? "true" : "false");
+          var panel = document.getElementById("panel-" + t.getAttribute("data-tab"));
+          if (panel) panel.hidden = !on;
+        });
+      });
+    });
+
+    document.querySelectorAll(".copy").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var code = btn.closest(".code").querySelector("code").textContent;
+        if (navigator.clipboard) {
+          navigator.clipboard.writeText(code).then(function () {
+            btn.textContent = "Copied";
+            setTimeout(function () { btn.textContent = "Copy"; }, 1600);
+          });
+        }
+      });
+    });
+  })();
+</script>
+</body>
+</html>
